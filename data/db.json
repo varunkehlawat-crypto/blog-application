@@ -1,0 +1,12 @@
+{
+  "blogs": [
+    {
+      "title": "b  bb",
+      "body": "yuygfy",
+      "img": "jj",
+      "author": "mario",
+      "id": "bpNMG2PDeGU"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
